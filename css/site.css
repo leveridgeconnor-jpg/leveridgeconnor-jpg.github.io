@@ -146,6 +146,26 @@ h3 { font-size: 1.25rem; margin: 1.4rem 0 0.4rem; }
   font-size: 0.82rem;
   padding-top: 0.35rem;
 }
+.previews {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.previews video {
+  width: 100%;
+  height: auto;
+  background: var(--navy);
+  border: 1px solid var(--line);
+}
+.previews figcaption {
+  color: var(--muted);
+  font-size: 0.82rem;
+  padding-top: 0.35rem;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.2rem 0; }
+@media (min-width: 801px) {
+  .previews { grid-template-columns: 1fr; }
+}
 
 .site-footer {
   border-top: 1px solid var(--line);
